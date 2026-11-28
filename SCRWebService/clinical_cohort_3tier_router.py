@@ -472,7 +472,19 @@ def _synthesize_chartrecall_3tier_cds(
     }
 
 
+
+def _load_hci_se001_workbench_script() -> str:
+    for cand in (
+        Path(__file__).resolve().parents[2] / "workspace-tooling" / "frontend-shims" / "hciSe001PolicyDenial.js",
+        Path(__file__).resolve().parents[3] / "workspace-tooling" / "frontend-shims" / "hciSe001PolicyDenial.js",
+    ):
+        if cand.is_file():
+            return "<script>\n" + cand.read_text(encoding="utf-8") + "\n</script>"
+    return ""
+
+
 def _render_workbench_html(service_name: str, sibling_slug: str) -> str:
+    _hci_se001_script = _load_hci_se001_workbench_script()
     return rf"""<!DOCTYPE html>
 <html lang="en" data-sfds-layout-mode="tabbed" data-theme="dark">
 <head>
@@ -1300,6 +1312,7 @@ def _render_workbench_html(service_name: str, sibling_slug: str) -> str:
     }}
     loadSummary().then(loadPatients);
   </script>
+  {_hci_se001_script}
 </body>
 </html>"""
 

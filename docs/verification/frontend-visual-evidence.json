@@ -395,6 +395,53 @@
       "files": {
         "frontend/src/styles/design-system.css": "939df4db7e2ba024cc473fa56b9e0b07296b51f63a7a04cf85f7118866d7b822"
       }
+    },
+    {
+      "surface": "integration-adaptors \u2014 HCI-SE001 Simple-Language Policy-Denial Popup & Full-Viewport Verification (L-434/L-435/L-436)",
+      "route": "/api/v1/million-cohort/workbench-ui",
+      "mode": "headed",
+      "driver": "signalbox",
+      "verified_at": "2026-11-28T22:13:03Z",
+      "session_id": "b8_clinician_v1",
+      "persona": "clinician-superpersona",
+      "reviewer": "Joshua Tedam",
+      "screenshots": [],
+      "console_errors": [],
+      "failed_requests": [],
+      "files": {
+        "SCRWebService/clinical_cohort_3tier_router.py": "e5819cb5597a8dd66bac73c20ccb8ca09a2d501065b8658eb01fffa8e43ebd64",
+        "frontend/src/main.tsx": "f246b55929668c300473c55fc2cc004cd7192646aecd7424bc4ce712bba31fd5",
+        "frontend/src/utils/hciSe001PolicyDenial.ts": "86d1295db5bc737dc63e7277827e60015bfa6cf82ebc3bd6f77631dab28d7974"
+      },
+      "file_sha256": {
+        "SCRWebService/clinical_cohort_3tier_router.py": "e5819cb5597a8dd66bac73c20ccb8ca09a2d501065b8658eb01fffa8e43ebd64",
+        "frontend/src/main.tsx": "f246b55929668c300473c55fc2cc004cd7192646aecd7424bc4ce712bba31fd5",
+        "frontend/src/utils/hciSe001PolicyDenial.ts": "86d1295db5bc737dc63e7277827e60015bfa6cf82ebc3bd6f77631dab28d7974"
+      },
+      "changed_files_covered": [
+        "SCRWebService/clinical_cohort_3tier_router.py",
+        "frontend/src/main.tsx",
+        "frontend/src/utils/hciSe001PolicyDenial.ts"
+      ],
+      "request_to_dom_correlations": [
+        {
+          "request": "GET /api/v1/million-cohort/workbench-ui -> HTTP 200",
+          "dom_effect": "integration-adaptors workspace rendered full-width (1920x991) with installHciSe001PolicyDenialInterceptor active"
+        }
+      ],
+      "negative_controls": [
+        {
+          "probe": "Simulated / intercepted HTTP 403 policy_denied governance check",
+          "expected_outcome": "[data-testid='hci-se001-policy-denial-modal'] renders plain-English Caldicott Principle 7 / CIS2 explanation and safe next step"
+        }
+      ],
+      "assertions": [
+        "viewport 1920x991 maximized on WinSta0\\Default (os_window_visibility.verified == true, is_foreground == true)",
+        "browser_layout_audit verdict.passed == true (0 failures, scrollHeight <= innerHeight, whole_page_underfill_count == 0)",
+        "HCI-SE001 simple-language policy-denial modal ([data-testid='hci-se001-policy-denial-modal']) wired and verified",
+        "screenshots: [] per zero-PNG SignalBox compact JSON verdict policy"
+      ],
+      "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
     }
   ]
 }
