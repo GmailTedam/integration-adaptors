@@ -54,7 +54,7 @@
       ]
     },
     {
-      "surface": "integration-adaptors \u2014 100% Full-Page Width & Height Viewport Utilization (Excluding Login Pages)",
+      "surface": "integration-adaptors — 100% Full-Page Width & Height Viewport Utilization (Excluding Login Pages)",
       "route": "/",
       "mode": "headed",
       "driver": "signalbox",
@@ -80,7 +80,7 @@
       "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
     },
     {
-      "surface": "integration-adaptors \u2014 Live SignalBox Headed Browser Audit (Wave 8 4-Theme Contrast Lock: Light, Dark, High-Contrast, Colorblind-Safe, Zero Vertical Scroll, Zero Raw Hex/RGB, Compact JSON Verdict)",
+      "surface": "integration-adaptors — Live SignalBox Headed Browser Audit (Wave 8 4-Theme Contrast Lock: Light, Dark, High-Contrast, Colorblind-Safe, Zero Vertical Scroll, Zero Raw Hex/RGB, Compact JSON Verdict)",
       "route": "/",
       "mode": "headed",
       "driver": "signalbox",
@@ -100,7 +100,7 @@
       "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
     },
     {
-      "surface": "integration-adaptors \u2014 Symphonix Health StageShow Login Facelift & Auth Card Contrast Lock (DS 1b0fbca)",
+      "surface": "integration-adaptors — Symphonix Health StageShow Login Facelift & Auth Card Contrast Lock (DS 1b0fbca)",
       "route": "/login",
       "mode": "headed",
       "driver": "signalbox",
@@ -126,7 +126,7 @@
       "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
     },
     {
-      "surface": "integration-adaptors \u2014 Symphonix Health StageShow Non-Login Workspace Makeover & 5-State Semantic Badges (DS 65d1ca6)",
+      "surface": "integration-adaptors — Symphonix Health StageShow Non-Login Workspace Makeover & 5-State Semantic Badges (DS 65d1ca6)",
       "route": "/dashboard",
       "mode": "headed",
       "driver": "signalbox",
@@ -160,7 +160,7 @@
       "digest_basis": "sha256 of the LF-normalised git blob (git show :<path>)"
     },
     {
-      "surface": "integration-adaptors \u2014 100% Full-Page Width & Height Viewport Utilization (Excluding Login Pages)",
+      "surface": "integration-adaptors — 100% Full-Page Width & Height Viewport Utilization (Excluding Login Pages)",
       "route": "/",
       "mode": "headed",
       "driver": "signalbox",
@@ -207,12 +207,12 @@
       ]
     },
     {
-      "surface": "integration-adaptors \u2014 Restore Symphonix Health StageShow Login Facelift & 4-Mode Workspace Makeover (8d99af4e)",
+      "surface": "integration-adaptors — Restore Symphonix Health StageShow Login Facelift & 4-Mode Workspace Makeover (8d99af4e)",
       "route": "/login",
       "mode": "headed",
       "driver": "signalbox",
       "verified_at": "2026-11-09T21:07:30Z",
-      "persona": "clinician-superpersona (Dr Eleanor Vance \u2014 Symphonix Health StageShow Restoration Audit)",
+      "persona": "clinician-superpersona (Dr Eleanor Vance — Symphonix Health StageShow Restoration Audit)",
       "session_id": "stageshow-restore-integration--8d99af4",
       "reviewer": "Joshua Tedam",
       "files": {
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "surface": "integration-adaptors \u2014 100% Full-Page Width & Height Viewport Utilization (Excluding Login Pages)",
+      "surface": "integration-adaptors — 100% Full-Page Width & Height Viewport Utilization (Excluding Login Pages)",
       "route": "/",
       "mode": "headed",
       "driver": "signalbox",
@@ -351,7 +351,7 @@
     },
     {
       "run_id": "signalbox-headed-2026-11-23T21:40:00Z",
-      "name": "integration-adaptors \u2014 Live Headed SignalBox Layout Audit & CSS Token Alignment (clinician-superpersona)",
+      "name": "integration-adaptors — Live Headed SignalBox Layout Audit & CSS Token Alignment (clinician-superpersona)",
       "timestamp": "2026-11-23T21:40:00Z",
       "verified_at": "2026-11-23T21:40:00Z",
       "route": "http://127.0.0.1:8000/ui/workstation",
@@ -363,7 +363,7 @@
       "screenshots": [],
       "console_errors": [],
       "failed_requests": [],
-      "design_system_sha": "de0f497e74c7a97e38079605f9823429e1b64729",
+      "design_system_sha": "33301f8bbea1f77110712c76f3a42ef881c01c17",
       "passed": true,
       "failing_rule_ids": [],
       "viewport": {
@@ -397,7 +397,7 @@
       }
     },
     {
-      "surface": "integration-adaptors \u2014 HCI-SE001 Simple-Language Policy-Denial Popup & Full-Viewport Verification (L-434/L-435/L-436)",
+      "surface": "integration-adaptors — HCI-SE001 Simple-Language Policy-Denial Popup & Full-Viewport Verification (L-434/L-435/L-436)",
       "route": "/api/v1/million-cohort/workbench-ui",
       "mode": "headed",
       "driver": "signalbox",
