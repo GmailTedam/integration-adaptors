@@ -1,0 +1,36 @@
+{
+  "schema": "symphonix.training_agent_repo_manifest.v1",
+  "repo_name": "integration-adaptors",
+  "role": "clinical_or_operational_sibling",
+  "surface_type": "workbench_ui",
+  "ui_roots": [
+    "frontend/src/",
+    "SCRWebService/main.py"
+  ],
+  "curriculum_group": "tenant_platform_assurance",
+  "actor_persona": "uat-tester-superpersona",
+  "superpersona_id": "uat-tester-superpersona",
+  "gharra_skills": [
+    "workflow-coaching",
+    "evidence-retrieval",
+    "human-escalation",
+    "friction-triage",
+    "rehearsal-assessment",
+    "mastery-recall"
+  ],
+  "training_entrypoint": "frontend/src/ -> Help with this task / Training Hub",
+  "zero_phi_telemetry": true,
+  "high_acuity_suppression": false,
+  "static_outage_fallback": true,
+  "sop": {
+    "sop_id": "SOP-TA-INTEGRATION_ADAPTORS",
+    "sop_version": "2026.12",
+    "review_date": "2027-06-01",
+    "escalation_target": "uat-tester-superpersona",
+    "steps": [
+      "Verify service registration, role scope, and policy version before diagnosing.",
+      "Route permission denials to access support and outages to service support.",
+      "Keep RBAC, agent-instance talent, and human proficiency strictly separated."
+    ]
+  }
+}
